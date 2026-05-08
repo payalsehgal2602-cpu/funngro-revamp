@@ -1,0 +1,166 @@
+*{
+  margin:0;
+  padding:0;
+  box-sizing:border-box;
+}
+
+body{
+  font-family:Arial, sans-serif;
+  background:#0f172a;
+  color:white;
+  line-height:1.6;
+}
+
+nav{
+  display:flex;
+  justify-content:space-between;
+  align-items:center;
+  padding:20px 8%;
+  background:#111827;
+}
+
+.logo{
+  font-size:28px;
+  font-weight:bold;
+  color:#22c55e;
+}
+
+nav ul{
+  display:flex;
+  list-style:none;
+  gap:20px;
+}
+
+nav ul li a{
+  text-decoration:none;
+  color:white;
+}
+
+.hero{
+  display:flex;
+  justify-content:space-between;
+  align-items:center;
+  padding:80px 8%;
+  gap:40px;
+  flex-wrap:wrap;
+}
+
+.hero-text{
+  flex:1;
+}
+
+.hero-text h1{
+  font-size:52px;
+  margin-bottom:20px;
+}
+
+.hero-text p{
+  margin-bottom:25px;
+  font-size:18px;
+}
+
+.hero-image{
+  flex:1;
+}
+
+.hero-image img{
+  width:100%;
+  border-radius:20px;
+}
+
+button{
+  padding:12px 24px;
+  border:none;
+  background:#22c55e;
+  color:white;
+  border-radius:8px;
+  cursor:pointer;
+  transition:0.3s;
+}
+
+button:hover{
+  background:#16a34a;
+  transform:scale(1.05);
+}
+
+section{
+  padding:70px 8%;
+}
+
+h2{
+  text-align:center;
+  margin-bottom:40px;
+  font-size:36px;
+}
+
+.card-container{
+  display:flex;
+  gap:25px;
+  flex-wrap:wrap;
+  justify-content:center;
+}
+
+.card{
+  background:#1e293b;
+  padding:25px;
+  border-radius:16px;
+  width:300px;
+  transition:0.3s;
+}
+
+.card:hover{
+  transform:translateY(-8px);
+}
+
+.benefits{
+  display:flex;
+  align-items:center;
+  gap:40px;
+  flex-wrap:wrap;
+}
+
+.benefit-image,
+.benefit-text{
+  flex:1;
+}
+
+.benefit-image img{
+  width:100%;
+  border-radius:20px;
+}
+
+.benefit-text ul{
+  margin-top:20px;
+}
+
+.benefit-text li{
+  margin-bottom:15px;
+}
+
+.cta{
+  text-align:center;
+  background:#111827;
+}
+
+footer{
+  text-align:center;
+  padding:20px;
+  background:#020617;
+}
+
+@media(max-width:768px){
+
+  .hero{
+    flex-direction:column;
+  }
+
+  .hero-text h1{
+    font-size:38px;
+  }
+
+  nav{
+    flex-direction:column;
+    gap:15px;
+  }
+
+}
